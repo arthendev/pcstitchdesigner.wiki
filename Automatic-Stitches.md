@@ -1,8 +1,8 @@
 ## What are Automatic Stitches?
 
-Sewing machines have a physical limit on how far the needle can travel between two consecutive stitch points. If two normal stitch points are placed further apart than this limit, the machine cannot execute the jump reliably.
+Sewing machines have a physical limit on how far apart two consecutive stitch points can be. If two normal stitch points are placed further apart than this limit, the machine would not be able to execute the jump reliably.
 
-**Automatic stitches** (auto-stitches) are intermediate points that PC Stitch Designer inserts *automatically* to bridge long gaps. They are computed on the fly from the existing stitch points and are displayed on the canvas as **× markers**. Auto-stitches are never stored in the file — they are recalculated each time the pattern changes.
+**Automatic stitches** (auto-stitches) are intermediate points that PC Stitch Designer inserts *automatically* to bridge long gaps. They are computed on the fly from the existing stitch points and are displayed on the canvas as **× markers**. Auto-stitches are both send in final pattern to the machine as well as stored in a stitch file.
 
 The status bar shows the total stitch count including auto-stitches: `Stitches: 38 (4 auto)`.
 
@@ -29,32 +29,32 @@ Two constraints control when auto-stitches are inserted:
 
 | Setting | Description |
 |---------|-------------|
-| **Maximum stitch length (mm)** | If the straight-line distance between two consecutive points exceeds this value, auto-stitches are inserted to divide the gap into smaller segments. Range: 0.01–9999.99 mm. |
+| **Maximum stitch length (mm)** | If the straight-line distance between two consecutive points exceeds this value, auto-stitches are inserted to divide the gap into smaller segments. |
 | **Max dx constraint (6 mm)** | Limits the longitudinal fabric transport distance between stitches. When exceeded, auto-stitches are inserted to keep the machine within its physical transport range. |
 
-Adjust the maximum length to match your machine's specifications. After clicking **OK**, auto-stitches are recalculated immediately and the stitch count in the status bar updates.
+After clicking **OK**, auto-stitches are recalculated immediately and the stitch count in the status bar updates.
 
 ---
 
 ## Align to Grid
 
-**Design → Automatic Stitches → Align to Grid** (checkable) snaps auto-stitch positions to the nearest integer canvas unit (1/6 mm). This can help produce cleaner output for machines that prefer regular spacing.
+**Design → Automatic Stitches → Align to Grid** (checkable) snaps auto-stitch positions to the nearest integer canvas unit (1/6 mm). This matches exactly the spacing which machine can process internally. Use it to see the exact pattern which machine will get from PC and will be processing.
 
 ---
 
 ## Remove All Auto-Stitches
 
-**Design → Automatic Stitches → Remove All** deletes all auto-stitches from the display. Note that auto-stitches are recalculated automatically when the pattern changes or when the maximum length is updated, so this operation mainly resets the display state.
+**Design → Automatic Stitches → Remove All** deletes all auto-stitches. Note that insertion of auto-stitches will be then completely disabled and the pattern transferred to the machine will also not include any auto-stitches.
 
 ---
 
 ## Convert Auto-Stitches to Normal Stitches
 
-**Design → Automatic Stitches → Convert to Normal Stitches** promotes all current auto-stitches to regular stitch points. They become part of the stored pattern and are saved to the file.
+**Design → Automatic Stitches → Convert to Normal Stitches** promotes all current auto-stitches to regular stitch points. They become part of the stored pattern and can be manually edited by the user.
 
-This is useful when you want to manually fine-tune the positions of intermediate points, or when you want to ensure the pattern is fixed and will not change if the maximum length setting is altered later.
+This is useful when you want to manually fine-tune the positions of intermediate points. Often you will get better sewing result by doing manual fine-tuning than relying on automatic rounding of the stitch points' coordinates to the resolution of the machine.
 
-The conversion is undoable (Ctrl+Z).
+The conversion is undoable (Ctrl+Z in not available).
 
 ---
 
