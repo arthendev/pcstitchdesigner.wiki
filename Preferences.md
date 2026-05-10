@@ -1,0 +1,66 @@
+Open the Preferences dialog via **Settings → Preferences** or the gear icon in the toolbar.
+
+The dialog is divided into two sections: **Machine** and **Display**.
+
+<!-- SCREENSHOT: Preferences dialog -->
+
+---
+
+## Machine Preferences
+
+| Setting | Options | Description |
+|---------|---------|-------------|
+| **Machine model** | PFAFF Creative 7570, 7550, 1475 CD | Selects the connected machine. Affects the serial protocol and available features. |
+| **COM port** | List of available ports | The serial port the machine is connected to. Use the **Refresh** button to update the list if the machine is connected after the dialog was opened. |
+| **High-speed mode** | On / Off | Enables a two times faster data transfer. Not available for PFAFF Creative 1475 CD. |
+
+---
+
+## Display Preferences — 9mm / MAXI Stitches
+
+These settings control how 9mm and MAXI patterns are rendered on the canvas.
+
+| Setting | Options | Description |
+|---------|---------|-------------|
+| **Line color** | Color picker | Color of the lines connecting stitch points |
+| **Line width** | Fine / Medium / Thick / Very Thick | Thickness of connecting lines |
+| **Stitch point color** | Color picker | Fill color of stitch point circle markers |
+| **Stitch point size** | Small / Medium / Large | Diameter of stitch point markers |
+| **Show stitch points by default** | Checkbox | Whether stitch point markers are visible when a pattern is opened |
+| **Grid color** | Color picker | Color of the grid lines |
+| **Show grid by default** | Checkbox | Whether the grid is visible when a pattern is opened |
+
+---
+
+## Display Preferences — Embroidery (Hoop Designs)
+
+Separate display settings for Small Hoop and Large Hoop designs. The options are similar to the 9mm/MAXI section above, allowing different visual styles for each design category.
+
+| Setting | Options | Description |
+|---------|---------|-------------|
+| **Line width** | Fine / Medium / Thick / Very Thick | Thickness of connecting lines |
+| **Stitch point size** | Small / Medium / Large | Diameter of stitch point markers |
+| **Show stitch points by default** | Checkbox | Default visibility of stitch point markers |
+| **Grid color** | Color picker | Color of the grid lines |
+| **Show grid by default** | Checkbox | Default visibility of the grid |
+
+---
+
+## Restoring Defaults
+
+The **Restore Defaults** button resets all display settings to their factory values. Machine settings are not affected.
+
+---
+
+## Applying Changes
+
+Click **OK** to save the preferences and apply them immediately to the open pattern. Click **Cancel** to discard any changes.
+
+Preferences are stored in the application configuration file and persist across sessions.
+
+---
+
+## Next Steps
+
+- [[Machine Communication]] — configure the serial port for machine connection.
+- [[View and Zoom]] — toggle grid and stitch points on the fly without opening Preferences.
