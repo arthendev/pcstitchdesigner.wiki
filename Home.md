@@ -15,8 +15,8 @@ PC Stitch Designer is a Windows desktop application for creating and editing sti
 | **Auto-stitches** | Automatically fill long gaps with intermediate stitches |
 | **Template image** | Load a background image to trace over |
 | **Animation** | Preview how the machine will stitch the pattern step by step |
-| **File I/O** | Open and save PCD/PCQ patterns; preview PCS/hoop embroidery files |
-| **Embroidery** | Open and preview hoop patterns and PCS files (editing planned) |
+| **File I/O** | Open and save 9 mm & MAXI stitch files(PCD/PCQ); preview embroidery files (PCS)|
+| **Embroidery** | Open and preview embroidery files (editing and machine tranfer are planned) |
 | **Machine link** | Send/load patterns to/from PFAFF machine P-Memory via serial port |
 
 ---
@@ -48,5 +48,6 @@ PC Stitch Designer is a Windows desktop application for creating and editing sti
 4. Choose **Add Stitch Point** from the toolbar and click on the canvas to place stitches.
 5. Use **File → Save** (Ctrl+S) to save your work as a `.pcd` file.
 6. Use **View → Animate Stitching** to preview the result.
+7. Use **Machine → Send P-Memory** to send the stitch pattern to the sewing machine.
 
 See [[Getting Started]] for a full walkthrough of the interface.
