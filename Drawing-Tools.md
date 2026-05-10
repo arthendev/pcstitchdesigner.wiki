@@ -33,6 +33,8 @@ Use Select to pick one or more stitch points for editing operations (cut, copy, 
 | Left-click on a point | Selects that single point |
 | Left-click + drag | Selects a contiguous range from the nearest start point to the nearest end point |
 | Left-click on empty canvas | Clears the selection |
+| Ctrl+Up/Down Arrows | Increase/Reduce the selection by 1 stitch point |
+| Ctrl+Left/Right Arrows | Move selection towards beginning / end of stitch pattern |
 | Escape | Clears the selection |
 
 Selected points are highlighted in blue. The selection toolbar appears while this tool is active, providing buttons to extend, reduce, or shift the selection by one stitch. See [[Selection and Editing]] for all operations available on a selection.
