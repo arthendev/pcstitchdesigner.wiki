@@ -1,8 +1,10 @@
 # PC Stitch Designer — User Manual
 
-PC Stitch Designer is a Windows desktop application for creating and editing stitch patterns for PFAFF sewing machines. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and transferring patterns directly to and from the machine's P-Memory over a serial connection.
+PC Stitch Designer is a PC application for creating and editing stitch patterns for PFAFF sewing machines, especially targeting PFAFF Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and transferring patterns directly to and from the machine's P-Memory over a serial connection.
 
 **Embroidery (hoop) patterns** can be opened and previewed. Full embroidery editing is planned for a future release — see [[Embroidery]].
+
+<img width="1000" alt="main_window" src="https://github.com/user-attachments/assets/6dd2b807-3b4b-4e6d-aebb-307527acb5ba" />
 
 ---
 
