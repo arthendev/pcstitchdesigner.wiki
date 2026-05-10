@@ -1,5 +1,3 @@
-# Animation
-
 The Animation Window shows a step-by-step playback of how the machine will stitch the pattern. Each step advances the "needle" by one stitch.
 
 Open it via **View → Animate Stitching** or the corresponding toolbar button.
