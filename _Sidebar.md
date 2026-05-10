@@ -1,0 +1,17 @@
+## PC Stitch Designer Manual
+
+* [[Home]]
+* [[Getting Started]]
+* [[File Management]]
+* [[Design Types and Hoops]]
+* [[Drawing Tools]]
+* [[Working with Stitches]]
+* [[Selection and Editing]]
+* [[Automatic Stitches]]
+* [[Template Image]]
+* [[View and Zoom]]
+* [[Animation]]
+* [[Preferences]]
+* [[Machine Communication]]
+* [[Keyboard Shortcuts]]
+* [[Embroidery]]
