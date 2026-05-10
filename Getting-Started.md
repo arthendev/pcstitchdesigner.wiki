@@ -1,0 +1,108 @@
+## System Requirements
+
+- Windows, Linux or MacOS operating system
+- Python 3.12 with PyQt5 (when running from source), or the standalone `PCStitchDesigner.exe` build for Windows
+- PFAFF sewing machine connected via serial (COM) port for machine communication (e.g. USB cable)
+
+---
+
+## Launching the Application
+
+**From the executable:** Double-click `PCStitchDesigner.exe`.
+
+**From source:**
+```
+python pc_designer.py
+```
+
+---
+
+## Window Layout
+
+The main window is divided into the following areas:
+
+<!-- SCREENSHOT: Annotated main window overview -->
+
+### Title Bar
+
+Displays the application name and the currently open file. An asterisk (`*`) appears after the filename when there are unsaved changes, e.g. `pattern.pcd * — PC Stitch Designer`.
+
+### Menu Bar
+
+Contains all application commands organized into menus:
+
+| Menu | Purpose |
+|------|---------|
+| **File** | New, open, save, browser, recent files |
+| **Edit** | Undo/redo, clipboard, selection operations, mirror, resize/rotate |
+| **Tools** | Switch between drawing tools |
+| **View** | Zoom, fit, grid, orientation, animation |
+| **Design** | Set design type, hoop, stitch options, template image |
+| **Machine** | P-Memory operations, machine configuration |
+| **Settings** | Preferences |
+| **Help** | Online documentation, version check |
+
+### Main Toolbar
+
+The main toolbar (below the menu bar) provides one-click access to the most common actions:
+
+| Button | Action |
+|--------|--------|
+| Undo / Redo | Undo or redo the last change |
+| **Pan** | Scroll the canvas by dragging |
+| **Select Stitch Points** | Select a range of stitch points |
+| **Add Stitch Point** | Click to add new stitch points |
+| **Move Stitch Point** | Drag existing points to new positions |
+| **Delete Stitch Point** | Click a point to remove it |
+| Zoom In / Out | Change the zoom level |
+| Fit Height / Screen / Pattern | Adjust zoom to fit canvas |
+| Toggle Orientation | Switch between Default and Sewing Direction views |
+| Show Grid | Toggle the grid overlay |
+| Show Stitch Points | Toggle stitch point markers |
+| Show Auto Stitch Points | Toggle auto-stitch markers |
+| Animate Stitching | Open the animation window |
+| Preferences | Open the preferences dialog |
+
+Two additional context toolbars appear when needed:
+
+- **Selection toolbar** — shown when the Select tool is active: Extend/Reduce selection by 1, Move selection forward/backward.
+- **Template edit toolbar** — shown during template resize/rotate mode: Accept or Cancel the transformation.
+
+### Color Palette Bar
+
+A narrow toolbar along the left edge of the window. When a pattern with thread colors is loaded, it displays a swatch for each color. Colors are available only for embroidery designs.
+
+### Canvas
+
+The large central area showing the stitch pattern. The canvas:
+
+- Has a **blue border** indicating the pattern area boundaries.
+- Shows stitch points as filled circles and connecting lines (colored by thread palette for embroidery designs).
+- Marks the **first stitch** with a green circle and the **last stitch** with a red circle (9mm/MAXI designs only).
+- Optionally shows a **grid** and **auto-stitch markers** (×).
+- Can display a semi-transparent **template image** as a tracing guide.
+
+### Status Bar
+
+The status bar at the bottom shows four pieces of information:
+
+| Section | Example | Description |
+|---------|---------|-------------|
+| Left | `Tool: Add Stitch Point` | Currently active tool |
+| Right | `x: 45  y: 12  (7.5 mm, 2.0 mm)` | Cursor position in canvas units and millimetres |
+| Right | `W: 15.3 mm  H: 8.2 mm` | Total size of the stitch pattern |
+| Right | `Stitches: 38 (4 auto)` | Total stitch count, with auto-stitch count in parentheses |
+
+---
+
+## Opening a Pattern
+
+Use **File → Open** (Ctrl+O) to open a file browser, or **File → Browser** to open the Pattern Browser with a preview window. See [[File Management]] for details.
+
+---
+
+## Next Steps
+
+- Learn about [[Design Types and Hoops]] to choose the right canvas for your machine.
+- Explore [[Drawing Tools]] to start placing stitches.
+- See [[Keyboard Shortcuts]] for a quick-reference table.
