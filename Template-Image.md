@@ -22,7 +22,7 @@ The image is scaled and positioned to fillthe canvas height. You can then resize
 
 **Design → Template Image → Resize/Rotate** enters template editing mode.
 
-<img width="1202" height="732" alt="template_resize" src="https://github.com/user-attachments/assets/7bf53e5a-c7e5-4328-b298-8b03550b1e80" />
+<img width="900" alt="template_resize" src="https://github.com/user-attachments/assets/7bf53e5a-c7e5-4328-b298-8b03550b1e80" />
 
 Eight handles appear around the image:
 
