@@ -1,4 +1,4 @@
-PC Stitch Designer can connect directly to PFAFF sewing machines via a serial (COM) port to read and write patterns stored in the machine's internal **P-Memory**.
+PC Stitch Designer can connect directly to classic PFAFF sewing machines via a serial (COM) port to read and write patterns stored in the machine's internal **P-Memory**.
 
 ---
 
