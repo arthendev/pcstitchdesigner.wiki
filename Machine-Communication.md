@@ -4,11 +4,11 @@ PC Stitch Designer can connect directly to PFAFF sewing machines via a serial (C
 
 ## Supported Machines
 
-| Machine model | High-speed mode |
+| Machine model | Remarks |
 |--------------|----------------|
-| PFAFF Creative 7570 | Supported |
-| PFAFF Creative 7550 | Supported |
-| PFAFF Creative 1475 CD | Not supported |
+| PFAFF Creative 7570 | 9 mm and MAXI stitches |
+| PFAFF Creative 7550 | 9 mm and MAXI stitches|
+| PFAFF Creative 1475 CD | 9 mm stitches |
 
 ---
 
