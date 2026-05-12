@@ -64,7 +64,7 @@ Apply to the currently selected points:
 
 **Edit → Resize/Rotate** enters a special transformation mode for the current selection.
 
-<!-- SCREENSHOT: Resize/rotate mode with green bounding box and handles -->
+<img width="900" alt="selection_resize_rotate" src="https://github.com/user-attachments/assets/70eff68b-eb74-4bc0-a83f-84b90966311b" />
 
 A green dashed bounding box appears around the selected points, with eight handles:
 
