@@ -2,9 +2,9 @@ Open the Preferences dialog via **Settings → Preferences** or the gear icon in
 
 The dialog is divided into two sections: **General** and **Display**.
 
-<img width="900" alt="preferences_dialog" src="https://github.com/user-attachments/assets/98edb2f9-12ac-496a-920a-55fbe58f019b" />
+<img width="578" alt="preferences_dialog" src="https://github.com/user-attachments/assets/98edb2f9-12ac-496a-920a-55fbe58f019b" />
 
-<img width="900" alt="preferences_dialog_display" src="https://github.com/user-attachments/assets/9b218d19-6c40-4721-97f2-9b13a4b7565c" />
+<img width="578" alt="preferences_dialog_display" src="https://github.com/user-attachments/assets/9b218d19-6c40-4721-97f2-9b13a4b7565c" />
 
 ---
 
