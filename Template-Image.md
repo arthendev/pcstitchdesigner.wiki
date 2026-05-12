@@ -12,11 +12,9 @@ A **template image** is a background picture displayed beneath the stitch patter
 - BMP (`.bmp`)
 - TIFF (`.tif`, `.tiff`)
 
-After selecting a file, the image appears on the canvas as a semi-transparent overlay with an **orange dashed border**.
+After selecting a file, the image appears on the canvas as a semi-transparent overlay.
 
-<!-- SCREENSHOT: Canvas with template image and orange dashed border -->
-
-The image is scaled and positioned to cover the canvas area. You can then resize and reposition it using the Resize/Rotate tool (see below).
+The image is scaled and positioned to fillthe canvas height. You can then resize and reposition it using the Resize/Rotate tool (see below).
 
 ---
 
@@ -24,7 +22,7 @@ The image is scaled and positioned to cover the canvas area. You can then resize
 
 **Design → Template Image → Resize/Rotate** enters template editing mode.
 
-<!-- SCREENSHOT: Template in resize/rotate mode with handles -->
+<img width="1202" height="732" alt="template_resize" src="https://github.com/user-attachments/assets/7bf53e5a-c7e5-4328-b298-8b03550b1e80" />
 
 Eight handles appear around the image:
 
