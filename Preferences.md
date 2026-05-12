@@ -2,13 +2,11 @@ Open the Preferences dialog via **Settings → Preferences** or the gear icon in
 
 The dialog is divided into two sections: **General** and **Display**.
 
-<img width="578" alt="preferences_dialog" src="https://github.com/user-attachments/assets/98edb2f9-12ac-496a-920a-55fbe58f019b" />
-
-<img width="578" alt="preferences_dialog_display" src="https://github.com/user-attachments/assets/9b218d19-6c40-4721-97f2-9b13a4b7565c" />
-
 ---
 
 ## General — Machine Preferences
+
+<img width="578" alt="preferences_dialog" src="https://github.com/user-attachments/assets/98edb2f9-12ac-496a-920a-55fbe58f019b" />
 
 | Setting | Options | Description |
 |---------|---------|-------------|
@@ -19,6 +17,8 @@ The dialog is divided into two sections: **General** and **Display**.
 ---
 
 ## Display Preferences — 9mm / MAXI Stitches
+
+<img width="578" alt="preferences_dialog_display" src="https://github.com/user-attachments/assets/9b218d19-6c40-4721-97f2-9b13a4b7565c" />
 
 These settings control how 9mm and MAXI patterns are rendered on the canvas.
 
