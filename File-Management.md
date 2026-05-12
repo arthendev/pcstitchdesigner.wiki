@@ -28,7 +28,7 @@ If the current pattern has unsaved changes, you are asked whether to save before
 
 **File → Browser** opens the Pattern Browser — a file dialog with a built-in live preview panel.
 
-<img width="1102" height="632" alt="pattern_browser" src="https://github.com/user-attachments/assets/b0179238-d39e-468d-875a-de855eb553bf" />
+<img width="900" alt="pattern_browser" src="https://github.com/user-attachments/assets/b0179238-d39e-468d-875a-de855eb553bf" />
 
 **Browser features:**
 
