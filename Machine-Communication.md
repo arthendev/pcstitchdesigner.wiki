@@ -53,7 +53,8 @@ Open it via the **Machine** menu:
 
 All four open the same P-Memory dialog, pre-selecting the relevant action.
 
-<!-- SCREENSHOT: P-Memory dialog with slot table -->
+<img width="322" alt="pmemory_dialog" src="https://github.com/user-attachments/assets/2a96a0c3-48ad-40fa-b1c5-95e4d6f4a076" />
+
 
 ### P-Memory Dialog Layout
 
@@ -107,6 +108,8 @@ Removes a pattern from the machine's P-Memory.
 ### Preview a Slot
 
 Select a slot and click **Preview** to display a temporary preview window showing the pattern's stitch path and dimensions, without loading it into the editor.
+
+<img width="794" alt="pmemory_dialog_preview" src="https://github.com/user-attachments/assets/abe866cd-5eb5-4f22-9fc4-bd8c64c691d6" />
 
 ---
 
