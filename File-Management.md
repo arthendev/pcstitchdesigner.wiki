@@ -2,8 +2,8 @@
 
 | Extension | Format | Read | Write | Notes |
 |-----------|--------|------|-------|-------|
-| `.pcd` | PC Designer 9mm stitch pattern | ✓ | ✓ | Machine transfer available |
-| `.pcq` | PC Designer MAXI stitch pattern | ✓ | ✓ | Machine transfer available |
+| `.pcd` | 9mm stitch pattern | ✓ | ✓ | Machine transfer available |
+| `.pcq` | MAXI stitch pattern | ✓ | ✓ | Machine transfer available |
 | `.pcs` | Embroidery pattern | ✓ | — | Preview/import only |
 
 ---
