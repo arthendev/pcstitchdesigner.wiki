@@ -2,7 +2,7 @@ The Animation Window shows a step-by-step playback of how the machine will stitc
 
 Open it via **View → Animate Stitching** or the corresponding toolbar button.
 
-<!-- SCREENSHOT: Animation window with playback controls -->
+<img width="862" height="612" alt="animation_window" src="https://github.com/user-attachments/assets/7bdd62a9-709d-41ec-94d6-eeaa76d0e753" />
 
 ---
 
@@ -24,7 +24,7 @@ A **size label** above the canvas shows the pattern dimensions in mm (width × h
 
 ## Playback Controls
 
-<!-- SCREENSHOT: Playback controls bar -->
+<img width="900" alt="animation_controls" src="https://github.com/user-attachments/assets/008b101d-7336-4921-8fa5-4852c00ef371" />
 
 | Control | Action |
 |---------|--------|
