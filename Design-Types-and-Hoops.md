@@ -6,8 +6,6 @@ PC Stitch Designer supports multiple design types, each representing a different
 
 Set the design type via the **Design** menu before adding stitches. The menu also shows the active type with a check mark.
 
-> Changing the design type after placing stitches is not recommended — the coordinate scale remains fixed and existing points may fall outside the new canvas bounds.
-
 ---
 
 ## Design Modes
@@ -50,7 +48,7 @@ MAXI patterns span a much larger area. The machine encodes transverse fabric tra
 
 ### Hoop Designs (Small Hoop, Large Hoop)
 
-Two hoop canvas sizes are also available in the Design menu for embroidery patterns. Hoop designs are currently **preview-only** — opening and viewing files is supported, but full editing is planned for a future release.
+Two hoop canvas sizes are also available in the Design menu for embroidery patterns. Hoop designs are currently **preview-only** — opening and viewing files is supported, but editing and transferring to the machine are not implemented yet
 
 See [[Embroidery]] for details on hoop design types, supported file formats, and planned features.
 
