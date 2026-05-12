@@ -21,7 +21,7 @@ python pc_designer.py
 
 The main window is divided into the following areas:
 
-<!-- SCREENSHOT: Annotated main window overview -->
+<img width="1000" alt="main_window" src="https://github.com/user-attachments/assets/7da7d1e2-0498-4ed1-9e99-2b469eed21a3" />
 
 ### Title Bar
 
