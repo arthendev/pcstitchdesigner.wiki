@@ -1,6 +1,6 @@
 # PC Stitch Designer — User Manual
 
-PC Stitch Designer is a PC application for creating and editing stitch patterns for PFAFF sewing machines, especially targeting PFAFF Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and transferring patterns directly to and from the machine's P-Memory over a serial connection.
+PC Stitch Designer is a PC application for creating and editing stitch patterns for PFAFF sewing machines, especially targeting PFAFF Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and [transferring patterns directly to and from the machine's P-Memory over a serial connection](https://github.com/arthendev/pcstitchdesigner/wiki/Machine-Communication).
 
 **Embroidery (hoop) patterns** can be opened and previewed. Full embroidery editing is planned for a future release — see [[Embroidery]].
 
@@ -53,3 +53,13 @@ PC Stitch Designer is a PC application for creating and editing stitch patterns 
 7. Use **Machine → Send P-Memory** to send the stitch pattern to the sewing machine.
 
 See [[Getting Started]] for a full walkthrough of the interface.
+
+## Donations
+
+This project was created entirely in my free time. It started when I was looking for a high-quality sewing machine and, by chance, came across a PFAFF Creative series. Being immediately impressed by the craftsmanship and engineering of this classic machine, it was sad to see the original software tools are outdated and not easy to use on recent systems anymore. I decided to build a modern, user-friendly alternative, that allows owners of these remarkable machines to continue using them with all their features.
+
+If you find this project useful and would like to say "thank you" for the work already done, you are very welcome to make a small donation.
+
+[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ALB975LFDA7AE)
+
+Thank you!
