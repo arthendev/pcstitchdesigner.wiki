@@ -22,7 +22,7 @@ A mode for defining sequences of 9 mm stitches. Not yet implemented
 
 ### Embroidery
 
-A mode for defining sequences of 9 mm stitches. Not yet implemented
+A mode for embroidery designs. Opening and preview functions are available. Editing and transferring to the machine are not implemented yet.
 
 ---
 
