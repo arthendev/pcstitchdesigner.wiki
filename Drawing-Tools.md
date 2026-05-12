@@ -1,6 +1,6 @@
 PC Stitch Designer provides a range of tools for interacting with the canvas. Select a tool from the **Tools** menu or from the toolbar. The active tool is shown in the status bar at the bottom-left of the window.
 
-<!-- SCREENSHOT: Toolbar with tools highlighted -->
+<img width="900" alt="toolbar_tools" src="https://github.com/user-attachments/assets/1441ca29-b6b3-4ef8-badf-a61bab078221" />
 
 ---
 
