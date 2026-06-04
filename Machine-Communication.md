@@ -113,6 +113,17 @@ Select a slot and click **Preview** to display a temporary preview window showin
 
 ---
 
+## Memory Card
+
+In addition to the internal P-Memory, PC Stitch Designer can also browse,
+load, save, and delete patterns on the machine's external memory card.
+Card operations use the same serial connection configured in Preferences.
+
+See [Memory Card](Memory-Card) for full details on card operations, the card dialog layout,
+and supported actions.
+
+---
+
 ## Memory Calculation
 
 Before sending, PC Stitch Designer calculates how many bytes the pattern will require in P-Memory, accounting for:
@@ -138,5 +149,6 @@ If the required bytes exceed the available free memory, a warning is shown and t
 ## Next Steps
 
 - [[Preferences]] — configure machine model and COM port.
+- [[Memory Card]] — work with patterns stored on a memory card.
 - [[Automatic Stitches]] — ensure the pattern satisfies stitch length limits before sending.
 - [[Animation]] — preview the pattern before transferring.
