@@ -1,5 +1,3 @@
-# Memory Card
-
 PC Stitch Designer can browse, load, save, and delete patterns stored on a
 sewing machine's external memory card. This works with the same serial
 connection used for P-Memory operations.
