@@ -13,5 +13,6 @@
 * [[Animation]]
 * [[Preferences]]
 * [[Machine Communication]]
+* [[Memory Card]]
 * [[Keyboard Shortcuts]]
 * [[Embroidery]]
