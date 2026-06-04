@@ -4,12 +4,14 @@ The dialog is divided into two sections: **General** and **Display**.
 
 ---
 
-## General — Machine Preferences
+## General Preferences
 
 <img width="578" alt="preferences_dialog" src="https://github.com/user-attachments/assets/98edb2f9-12ac-496a-920a-55fbe58f019b" />
 
 | Setting | Options | Description |
 |---------|---------|-------------|
+| **Language** | System Default / English / Deutsch (German) | Sets the UI language. A restart is required for the change to take effect. |
+| **Check for Updates** | Weekly / Monthly / Never | How often the application automatically checks GitHub for new releases. Manual check is always available via Help → Check for Updates. |
 | **Machine model** | PFAFF Creative 7570, 7550, 1475 CD | Selects the connected machine. Affects the serial protocol and available features. |
 | **COM port** | List of available ports | The serial port the machine is connected to. Use the **Refresh** button to update the list if the machine is connected after the dialog was opened. |
 | **High-speed mode** | On / Off | Enables a two times faster data transfer. Not available for PFAFF Creative 1475 CD. |
@@ -50,7 +52,7 @@ Separate display settings for Small Hoop and Large Hoop designs. The options are
 
 ## Restoring Defaults
 
-The **Restore Defaults** button resets all display settings to their factory values. Machine settings are not affected.
+The **Restore Defaults** button resets all display settings to their factory values. General settings (machine model, COM port, language, update check) are not affected.
 
 ---
 
@@ -60,9 +62,12 @@ Click **OK** to save the preferences and apply them immediately to the open patt
 
 Preferences are stored in the application configuration file and persist across sessions.
 
+> **Note:** Changing the language requires restarting the application for the new language to take effect.
+
 ---
 
 ## Next Steps
 
 - [[Machine Communication]] — configure the serial port for machine connection.
+- [[Memory Card]] — work with patterns stored on a memory card.
 - [[View and Zoom]] — toggle grid and stitch points on the fly without opening Preferences.
