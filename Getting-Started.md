@@ -38,9 +38,9 @@ Contains all application commands organized into menus:
 | **Tools** | Switch between drawing tools |
 | **View** | Zoom, fit, grid, orientation, animation |
 | **Design** | Set design type, hoop, stitch options, template image |
-| **Machine** | P-Memory operations, machine configuration |
-| **Settings** | Preferences |
-| **Help** | Online documentation, version check |
+| **Machine** | P-Memory and memory card operations, machine configuration |
+| **Settings** | Preferences (language, updates, display) |
+| **Help** | Online documentation, check for updates, version info |
 
 ### Main Toolbar
 
@@ -105,4 +105,5 @@ Use **File → Open** (Ctrl+O) to open a file browser, or **File → Browser** t
 
 - Learn about [[Design Types and Hoops]] to choose the right canvas for your machine.
 - Explore [[Drawing Tools]] to start placing stitches.
+- See [Preferences](Preferences) to configure language, machine, and update settings.
 - See [[Keyboard Shortcuts]] for a quick-reference table.
