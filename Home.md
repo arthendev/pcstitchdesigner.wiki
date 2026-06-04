@@ -39,9 +39,9 @@ PC Stitch Designer is a PC application for creating and editing stitch patterns 
 10. [[Animation]]
 11. [[Preferences]]
 12. [[Machine Communication]]
-13. [Memory Card](Memory-Card)
-14. [Keyboard Shortcuts](Keyboard-Shortcuts)
-15. [Embroidery](Embroidery)
+13. [[Memory Card]]
+14. [[Keyboard Shortcuts]]
+15. [[Embroidery]]
 
 ---
 
