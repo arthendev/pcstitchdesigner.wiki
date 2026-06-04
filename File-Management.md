@@ -42,6 +42,12 @@ If the current pattern has unsaved changes, you are asked whether to save before
 
 Click **Open** (or double-click a file) to load the selected pattern.
 
+### From Machine Memory Card
+
+Patterns stored on a connected machine's memory card can be loaded directly
+without saving them to disk first. Use **Machine → Load Card Stitch** to browse
+and open patterns from the card. See [Memory Card](Memory-Card) for details.
+
 ---
 
 ## Saving a Pattern
