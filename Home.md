@@ -1,6 +1,6 @@
 # PC Stitch Designer — User Manual
 
-PC Stitch Designer is a PC application for creating and editing stitch patterns and transferring them to classic sewing machines: PFAFF Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and [transferring patterns directly to and from the machine's P-Memory over a serial connection](https://github.com/arthendev/pcstitchdesigner/wiki/Machine-Communication).
+PC Stitch Designer is a PC application for creating and editing stitch patterns and transferring them to classic sewing machines: PFAFF Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and [transferring patterns directly to and from the machine's P-Memory over a serial connection](https://github.com/arthendev/pcstitchdesigner/wiki/Machine-Communication). Memory card read/write is also supported.
 
 **Embroidery (hoop) patterns** can be opened and previewed. Full embroidery editing is planned for a future release — see [[Embroidery]].
 
@@ -19,7 +19,9 @@ PC Stitch Designer is a PC application for creating and editing stitch patterns 
 | **Animation** | Preview how the machine will stitch the pattern step by step |
 | **File I/O** | Open and save 9 mm & MAXI stitch files(PCD/PCQ); preview embroidery files (PCS)|
 | **Embroidery** | Open and preview embroidery files (editing and machine tranfer are planned) |
-| **Machine link** | Send/load patterns to/from PFAFF machine P-Memory via serial port |
+| Machine link | Send/load patterns to/from PFAFF machine P-Memory and memory card via serial port |
+| Language | UI available in English and German (selectable in Preferences) |
+| Updates | Automatic check for new versions on GitHub (weekly or monthly) |
 
 ---
 
@@ -37,8 +39,9 @@ PC Stitch Designer is a PC application for creating and editing stitch patterns 
 10. [[Animation]]
 11. [[Preferences]]
 12. [[Machine Communication]]
-13. [[Keyboard Shortcuts]]
-14. [[Embroidery]]
+13. [Memory Card](Memory-Card)
+14. [Keyboard Shortcuts](Keyboard-Shortcuts)
+15. [Embroidery](Embroidery)
 
 ---
 
