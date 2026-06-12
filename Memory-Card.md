@@ -69,9 +69,15 @@ save first.
 ### Send (Write) Pattern to Card
 
 1. Open **Machine → Send Card Stitch**.
-2. Confirm the filename in the prompt dialog (if pattern is not opened from file).
-3. The current pattern is written to the card.
-4. The dialog verifies the write by re-querying the card index.
+2. If the document has a saved file name, that name is used automatically. If
+   the pattern was loaded from a memory card, the card's original name is used.
+3. When the **Always ask for filename** setting is enabled in
+   [Preferences](Preferences) → Extended, or when the document is unnamed, a
+   filename prompt dialog is shown. It is pre-filled with the current document
+   name if one exists, giving a preview of how the name will appear on the
+   machine.
+4. The current pattern is written to the card.
+5. The dialog verifies the write by re-querying the card index.
 
 ### Insert Pattern from Card
 
