@@ -20,7 +20,7 @@ The dialog is divided into three sections: **General**, **Display**, and **Exten
 
 ## Display Preferences — 9mm / MAXI Stitches
 
-<img width="578" height="405" alt="preferences_dialog_display" src="https://github.com/user-attachments/assets/511393fe-f42a-4289-a849-10926887d716" />
+<img width="581" height="389" alt="preferences_dialog_display" src="https://github.com/user-attachments/assets/1dd3e85c-0f1b-4e16-aad8-b30b0d40192a" />
 
 These settings control how 9mm and MAXI patterns are rendered on the canvas.
 
