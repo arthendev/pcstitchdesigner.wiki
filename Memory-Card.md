@@ -29,6 +29,8 @@ Loading, inserting and deleting commands open the Memory Card dialog, pre-select
 
 ## Memory Card Dialog Layout
 
+<img width="642" height="532" alt="memory_card_index" src="https://github.com/user-attachments/assets/cc8a2816-31a9-4c64-8df5-2d52820d7ac5" />
+
 The dialog shows all patterns stored on the card, organized into three tabs:
 
 | Tab | Content |
