@@ -1,6 +1,6 @@
 Open the Preferences dialog via **Settings → Preferences** or the gear icon in the toolbar.
 
-The dialog is divided into two sections: **General** and **Display**.
+The dialog is divided into three sections: **General**, **Display**, and **Extended**.
 
 ---
 
@@ -52,7 +52,16 @@ Separate display settings for Small Hoop and Large Hoop designs. The options are
 
 ## Restoring Defaults
 
-The **Restore Defaults** button resets all display settings to their factory values. General settings (machine model, COM port, language, update check) are not affected.
+The **Restore Defaults** button resets all display settings to their factory values. General settings (machine model, COM port, language, update check) and Extended settings are not affected.
+
+---
+
+## Extended Preferences
+
+| Setting | Options | Description |
+|---------|---------|-------------|
+| **Always ask for filename** | Checkbox | When enabled, a filename prompt is always shown before writing a pattern to a memory card. The dialog is pre-filled with the current document name if available. |
+| **Log communication** | Checkbox | Creates log files in the `/logs/` directory with detailed records of all serial communication. If you experience problems with communication with your sewing machine, please enable this option, work a while with the application until you experience some errors and then send content of `/logs/` directory to the developer: <img width="161" height="17" alt="mail" src="https://github.com/user-attachments/assets/7d81cc98-e343-4d55-b6ad-a06b17502218" /> |
 
 ---
 
