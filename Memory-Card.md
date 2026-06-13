@@ -4,6 +4,20 @@ connection used for P-Memory operations.
 
 ---
 
+## Supported Cards
+
+<img width="600" height="400" alt="creative_card" src="https://github.com/user-attachments/assets/84becb6b-288a-4786-83e3-8d8767a2f652" />
+
+Only the special **Creative Card** (pictured above) can be used to store your
+own stitch patterns. It is a writable memory card designed specifically for
+saving user-created designs.
+
+> **Important:** Standard embroidery cards that come pre-loaded with embroidery
+> designs are **read-only**. They cannot be used to write user patterns, and
+> the copyrighted contents cannot be transferred to the PC.
+
+---
+
 ## Supported Machines
 
 Memory card operations are available for PFAFF Creative series machines
