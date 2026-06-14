@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Getting Started]]
+* [[Installation]]
 * [[File Management]]
 * [[Design Types and Hoops]]
 * [[Drawing Tools]]
