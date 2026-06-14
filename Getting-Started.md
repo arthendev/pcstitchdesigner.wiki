@@ -15,6 +15,8 @@
 python pc_designer.py
 ```
 
+To run from sources, you'd need Python with required libraries. Check [[Installation]] for details.
+
 ---
 
 ## Window Layout
