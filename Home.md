@@ -19,7 +19,7 @@ PC Stitch Designer is a PC application for creating and editing stitch patterns 
 | **Animation** | Preview how the machine will stitch the pattern step by step |
 | **File I/O** | Open and save 9 mm & MAXI stitch files(PCD/PCQ); preview embroidery files (PCS)|
 | **Embroidery** | Open and preview embroidery files (editing and machine tranfer are planned) |
-| Machine link | Send/load patterns to/from PFAFF machine P-Memory and memory card via serial port |
+| Machine link | Send/load patterns to/from sewing machine's P-Memory and memory card via serial port |
 | Language | UI available in English and German (selectable in Preferences) |
 | Updates | Automatic check for new versions on GitHub (weekly or monthly) |
 
