@@ -14,7 +14,7 @@ PC Stitch Designer can connect directly to classic PFAFF sewing machines via a s
 
 ## Interface cable
 
-In order to connect your sewing machine to the PC, a dedicated interface cable is needed. Either the original PFAFF serial cable or a modern USB cable can be used.
+In order to connect your sewing machine to the PC, a dedicated interface cable is needed. Either the original serial cable or a modern USB cable can be used.
 
 <img width="500" alt="interface_cable_usb_800px" src="https://github.com/user-attachments/assets/9bf4e356-f66e-4b88-a583-df85a3a0f7e8" />
 
