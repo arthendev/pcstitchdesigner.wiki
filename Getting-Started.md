@@ -2,7 +2,7 @@
 
 - Windows, Linux or MacOS operating system
 - Python 3.12 with PyQt5 (when running from source), or the standalone `PCStitchDesigner.exe` build for Windows
-- PFAFF sewing machine connected via serial (COM) port for machine communication (e.g. USB cable)
+- Compatible sewing machine connected via serial (COM) port for machine communication (e.g. USB cable)
 
 ---
 
