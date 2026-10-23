@@ -1,6 +1,6 @@
 # PC Stitch Designer — User Manual
 
-PC Stitch Designer is a PC application for creating and editing stitch patterns and transferring them to classic sewing machines: PFAFF Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and [transferring patterns directly to and from the machine's P-Memory over a serial connection](https://github.com/arthendev/pcstitchdesigner/wiki/Machine-Communication). Memory card read/write is also supported.
+PC Stitch Designer is a PC application for creating and editing stitch patterns and transferring them to classic sewing machines: Pfaff Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and [transferring patterns directly to and from the machine's P-Memory over a serial connection](https://github.com/arthendev/pcstitchdesigner/wiki/Machine-Communication). Memory card read/write is also supported.
 
 **Embroidery (hoop) patterns** can be opened and previewed but neither edited nor transferred to or from the machine.
 
@@ -59,7 +59,7 @@ See [[Getting Started]] for a full walkthrough of the interface.
 
 ## Donations
 
-This project was created entirely in my free time. It started when I was looking for a high-quality sewing machine and, by chance, came across a PFAFF Creative series from 1990s. Being immediately impressed by the craftsmanship and engineering of this classic machines, it was sad to see the original software tools are outdated and not usable on recent computers anymore. I decided to build a modern, user-friendly alternative, that allows owners of these remarkable machines to continue using them with their own stitch designs.
+This project was created entirely in my free time. It started when I was looking for a high-quality sewing machine and, by chance, came across a Pfaff Creative series from 1990s. Being immediately impressed by the craftsmanship and engineering of this classic machines, it was sad to see the original software tools are outdated and not usable on recent computers anymore. I decided to build a modern, user-friendly alternative, that allows owners of these remarkable machines to continue using them with their own stitch designs.
 
 If you find this project useful and would like to say "thank you" for the work already done, you are very welcome to make a small donation.
 
