@@ -4,11 +4,21 @@ PC Stitch Designer can connect directly to classic PFAFF sewing machines via a s
 
 ## Supported Machines
 
-| Machine model | Remarks |
-|--------------|----------------|
-| PFAFF Creative 7570 | 9 mm and MAXI stitches |
-| PFAFF Creative 7550 | 9 mm and MAXI stitches|
-| PFAFF Creative 1475 CD | 9 mm stitches |
+| Machine model | P-Memory | Memory card | High-speed |
+|---------------|----------|-------------|------------|
+| PFAFF Creative 7570 | ✓ | ✓ (9 mm, MAXI, embroidery) | ✓ |
+| PFAFF Creative 7560 | — | ✓ (embroidery only) | ✓ |
+| PFAFF Creative 7562 | — | ✓ (embroidery only) | ✓ |
+| PFAFF Creative 7550 | ✓ | — | ✓ |
+| PFAFF Creative 1475 CD | ✓ | — | — |
+
+The application knows what each model can do, so the **Machine** menu only enables the commands that
+apply:
+
+- The 7560 and 7562 have no P-Memory, so the P-Memory commands remain disabled for them.
+- Hoop (embroidery) designs cannot be stored in P-Memory. **Send P-Memory** and **Insert P-Memory**
+  are disabled while a hoop design is open — use the memory card instead.
+- The 1475 CD has no high-speed mode.
 
 ---
 
@@ -32,7 +42,8 @@ If you need one, send me an e-mail and we'll see what can be done:
 3. Select your **machine model** from the dropdown.
 4. Select the **COM port** the cable is connected to. Use **Refresh** if the port does not appear.
 5. Optionally enable **High-speed mode** (not available for 1475 CD).
-6. Click **OK**.
+6. Click **Test Connection** to confirm the machine answers on that port.
+7. Click **OK**.
 
 See [[Preferences]] for full configuration details.
 
@@ -119,7 +130,7 @@ In addition to the internal P-Memory, PC Stitch Designer can also browse,
 load, save, and delete patterns on the machine's external memory card.
 Card operations use the same serial connection configured in Preferences.
 
-See [Memory Card](Memory-Card) for full details on card operations, the card dialog layout,
+See [[Memory Card]] for full details on card operations, the card dialog layout,
 and supported actions.
 
 ---
