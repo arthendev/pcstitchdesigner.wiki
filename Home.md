@@ -45,7 +45,7 @@ memory card. P-Memory remains reserved for 9 mm and MAXI patterns.
 11. [[View and Zoom]]
 12. [[Animation]]
 13. [[Embroidery]]
-14. [[Colors|Thread Colors and Palette]]
+14. [[Thread Colors and Palette]]
 15. [[Memory Card]]
 16. [[Preferences]]
 17. [[Machine Communication]]
