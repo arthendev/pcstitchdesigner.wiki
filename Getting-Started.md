@@ -15,7 +15,7 @@
 python pc_designer.py
 ```
 
-To run from sources, you'd need Python with required libraries. Check [Installation](Installation.md) for details.
+To run from sources, you'd need Python with required libraries. Check [[Installation]] for details.
 
 ---
 
@@ -77,7 +77,7 @@ Three additional context toolbars appear when needed:
 
 ### Color Palette Bar
 
-A narrow toolbar along the left edge of the window. For embroidery designs it displays a swatch for each thread colour; **clicking a swatch opens a colour picker** for that thread. 9 mm and MAXI patterns are sewn in the machine's own thread and have no palette. See [Thread Colors and Palette](Colors.md).
+A narrow toolbar along the left edge of the window. For embroidery designs it displays a swatch for each thread colour; **clicking a swatch opens a colour picker** for that thread. 9 mm and MAXI patterns are sewn in the machine's own thread and have no palette. See [[Colors|Thread Colors and Palette]].
 
 ### Canvas
 
@@ -106,13 +106,13 @@ The status bar at the bottom shows:
 
 ## Opening a Pattern
 
-Use **File → Open** (Ctrl+O) to open a file browser, or **File → Browser** to open the Pattern Browser with a preview window. See [File Management](File-Management.md) for details.
+Use **File → Open** (Ctrl+O) to open a file browser, or **File → Browser** to open the Pattern Browser with a preview window. See [[File Management]] for details.
 
 ---
 
 ## Next Steps
 
-- Learn about [Design Types and Hoops](Design-Types-and-Hoops.md) to choose the right canvas for your machine.
-- Explore [Drawing Tools](Drawing-Tools.md) to start placing stitches.
-- See [Preferences](Preferences) to configure language, machine, and update settings.
-- See [Keyboard Shortcuts](Keyboard-Shortcuts.md) for a quick-reference table.
+- Learn about [[Design Types and Hoops]] to choose the right canvas for your machine.
+- Explore [[Drawing Tools]] to start placing stitches.
+- See [[Preferences]] to configure language, machine, and update settings.
+- See [[Keyboard Shortcuts]] for a quick-reference table.
