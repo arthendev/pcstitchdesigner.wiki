@@ -1,80 +1,111 @@
-# PC Stitch Designer — User Manual
+## System Requirements
 
-PC Stitch Designer is a PC application for creating and editing stitch patterns and transferring them to classic sewing machines: Pfaff Creative 7570, 7550 and 1475 CD. The primary workflow covers **9mm and MAXI patterns**: drawing stitch paths on a canvas, animating the stitching sequence, and [transferring patterns directly to and from the machine's P-Memory over a serial connection](https://github.com/arthendev/pcstitchdesigner/wiki/Machine-Communication). Memory card read/write is also supported.
+- Windows, Linux or MacOS operating system
+- Python 3.12 with PyQt5 (when running from source), or the standalone `PCStitchDesigner.exe` build for Windows
+- Compatible sewing machine connected via serial (COM) port for machine communication (e.g. USB cable)
 
-**Embroidery (hoop) patterns** can be opened from a wide range of machine formats, edited like
-stitch patterns — including thread colours and colour changes — saved as `.pcs`, and written to a
-memory card. P-Memory remains reserved for 9 mm and MAXI patterns.
+---
+
+## Launching the Application
+
+**From the executable:** Double-click `PCStitchDesigner.exe`.
+
+**From source:**
+```
+python pc_designer.py
+```
+
+To run from sources, you'd need Python with required libraries. Check [Installation](Installation.md) for details.
+
+---
+
+## Window Layout
+
+The main window is divided into the following areas:
 
 <img width="1202" height="732" alt="main_window_overview_2" src="https://github.com/user-attachments/assets/3c2034ea-6278-433e-9e9e-7b45cebc63d3" />
 
+### Title Bar
+
+Displays the application name and the currently open file. An asterisk (`*`) appears after the filename when there are unsaved changes, e.g. `pattern.pcd * — PC Stitch Designer`.
+
+### Menu Bar
+
+Contains all application commands organized into menus:
+
+| Menu | Purpose |
+|------|---------|
+| **File** | New, open, save, browser, recent files |
+| **Edit** | Undo/redo, clipboard, selection operations, mirror, resize/rotate |
+| **Tools** | Switch between drawing tools |
+| **View** | Zoom, fit, grid, orientation, animation |
+| **Design** | Set design type, hoop, stitch options, template image |
+| **Machine** | P-Memory and memory card operations, machine configuration |
+| **Settings** | Preferences (language, updates, display) |
+| **Help** | Online documentation, check for updates, version info |
+
+### Main Toolbar
+
+The main toolbar (below the menu bar) provides one-click access to the most common actions:
+
+| Button | Action |
+|--------|--------|
+| Undo / Redo | Undo or redo the last change |
+| **Pan** | Scroll the canvas by dragging |
+| **Select Stitch Points** | Select a range of stitch points |
+| **Add Stitch Point** | Click to add new stitch points |
+| **Move Stitch Point** | Drag existing points to new positions |
+| **Delete Stitch Point** | Click a point to remove it |
+| Zoom In / Out | Change the zoom level |
+| Fit Height / Screen / Pattern | Adjust zoom to fit canvas |
+| Toggle Orientation | Switch between Default and Sewing Direction views |
+| Show Grid | Toggle the grid overlay |
+| Show Stitch Points | Toggle stitch point markers |
+| Show Auto Stitch Points | Toggle auto-stitch markers |
+| Animate Stitching | Open the animation window |
+| Preferences | Open the preferences dialog |
+
+Two additional context toolbars appear when needed:
+
+- **Selection toolbar** — shown when the Select tool is active: Extend/Reduce selection by 1, Move selection forward/backward.
+- **Template edit toolbar** — shown during template resize/rotate mode: Accept or Cancel the transformation.
+
+### Color Palette Bar
+
+A narrow toolbar along the left edge of the window. When a pattern with thread colors is loaded, it displays a swatch for each color. Colors are available only for embroidery designs.
+
+### Canvas
+
+The large central area showing the stitch pattern. The canvas:
+
+- Has a **blue border** indicating the pattern area boundaries.
+- Shows stitch points as filled circles and connecting lines (colored by thread palette for embroidery designs).
+- Marks the **first stitch** with a green circle and the **last stitch** with a red circle (9mm/MAXI designs only).
+- Optionally shows a **grid** and **auto-stitch markers** (×).
+- Can display a semi-transparent **template image** as a tracing guide.
+
+### Status Bar
+
+The status bar at the bottom shows four pieces of information:
+
+| Section | Example | Description |
+|---------|---------|-------------|
+| Left | `Tool: Add Stitch Point` | Currently active tool |
+| Right | `x: 45  y: 12  (7.5 mm, 2.0 mm)` | Cursor position in canvas units and millimetres |
+| Right | `W: 15.3 mm  H: 8.2 mm` | Total size of the stitch pattern |
+| Right | `Stitches: 38 (4 auto)` | Total stitch count, with auto-stitch count in parentheses |
+
 ---
 
-## Feature Overview
+## Opening a Pattern
 
-| Area | What you can do |
-|------|----------------|
-| **Drawing** | Add, move, and delete stitch points with precision tools |
-| **Measuring** | Measure the distance between two stitches with the ruler tool |
-| **Selection** | Range, section and freehand area selection; extend/reduce/shift; cut/copy/paste; mirror, resize, rotate, centre |
-| **Sections** | Mark sections in a design and select a whole section with one click |
-| **Thread colors** | Edit the embroidery thread palette and the colour changes between threads |
-| **Auto-stitches** | Automatically fill long gaps with intermediate stitches |
-| **Template image** | Load a background image to trace over |
-| **Animation** | Preview how the machine will stitch the pattern step by step |
-| **File I/O** | Open and save `PCD`/`PCQ`/`9mm`/`MAX`/`PCS`; import `DST`, `JEF`, `PEC`, `PES`, `HUS`, `VIP` and `VP3` |
-| **Embroidery** | Open, edit and save hoop designs, including colours; write them to a memory card |
-| **Machine link** | Send/load patterns to/from the machine's P-Memory and memory card over a serial connection |
-| **Languages** | UI available in twelve languages (selectable in Preferences) |
-| **Updates** | Automatic check for new versions on GitHub (weekly or monthly) |
+Use **File → Open** (Ctrl+O) to open a file browser, or **File → Browser** to open the Pattern Browser with a preview window. See [File Management](File-Management.md) for details.
 
 ---
 
-## Navigation
+## Next Steps
 
-1. [Getting Started](Getting-Started.md)
-2. [Installation](Installation.md)
-3. [File Management](File-Management.md)
-4. [Design Types and Hoops](Design-Types-and-Hoops.md)
-5. [Drawing Tools](Drawing-Tools.md)
-6. [Working with Stitches](Working-with-Stitches.md)
-7. [Selection and Editing](Selection-and-Editing.md)
-8. [Sections](Sections.md)
-9. [Thread Colors and Palette](Colors.md)
-10. [Automatic Stitches](Automatic-Stitches.md)
-11. [Template Image](Template-Image.md)
-12. [View and Zoom](View-and-Zoom.md)
-13. [Animation](Animation.md)
-14. [Preferences](Preferences.md)
-15. [Machine Communication](Machine-Communication.md)
-16. [Memory Card](Memory-Card.md)
-17. [Keyboard Shortcuts](Keyboard-Shortcuts.md)
-18. [Embroidery](Embroidery.md)
-
----
-
-## Quick Start
-
-1. Launch **PC Stitch Designer**.
-2. Choose **File → New** (Ctrl+N) to start a blank pattern.
-3. Select a design type from the **Design** menu (e.g. *9mm*).
-4. Choose **Add Stitch Point** from the toolbar and click on the canvas to place stitches.
-5. Use **File → Save** (Ctrl+S) to save your work as a `.pcd` file.
-6. Use **View → Animate Stitching** to preview the result.
-7. Use **Machine → Send P-Memory** to send the stitch pattern to the sewing machine.
-
-See [Getting Started](Getting-Started.md) for a full walkthrough of the interface.
-
-## Donations
-
-This project was created entirely in my free time. It started when I was looking for a high-quality sewing machine and, by chance, came across a Pfaff Creative series from 1990s. Being immediately impressed by the craftsmanship and engineering of this classic machines, it was sad to see the original software tools are outdated and not usable on recent computers anymore. I decided to build a modern, user-friendly alternative, that allows owners of these remarkable machines to continue using them with their own stitch designs.
-
-If you find this project useful and would like to say "thank you" for the work already done, you are very welcome to make a small donation.
-
-[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ALB975LFDA7AE)
-
-Thank you!
-
-## Disclaimer
-
-This software is a hobby project, not related to any manufacturer of consumer or industrial sewing equipment. It comes without any warranties. Always backup your important data!
+- Learn about [Design Types and Hoops](Design-Types-and-Hoops.md) to choose the right canvas for your machine.
+- Explore [Drawing Tools](Drawing-Tools.md) to start placing stitches.
+- See [Preferences](Preferences) to configure language, machine, and update settings.
+- See [Keyboard Shortcuts](Keyboard-Shortcuts.md) for a quick-reference table.
