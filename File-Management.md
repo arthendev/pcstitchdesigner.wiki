@@ -36,7 +36,7 @@ before its declared record count is still loaded and the missing part is reporte
 
 If the current pattern has unsaved changes, you are asked whether to save before continuing.
 
-> After creating a new pattern, set the design type via the **Design** menu before adding stitches. See [Design Types and Hoops](Design-Types-and-Hoops.md).
+> After creating a new pattern, set the design type via the **Design** menu before adding stitches. See [[Design Types and Hoops]].
 
 ---
 
@@ -55,7 +55,7 @@ evenly (you are told the percentage). The file is not modified on disk.
 
 **File → Browser** opens the Pattern Browser — a file dialog with a built-in live preview panel.
 
-<img width="900" alt="pattern_browser" src="https://github.com/user-attachments/assets/b0179238-d39e-468d-875a-de855eb553bf" />
+<img src="https://github.com/user-attachments/assets/2f34049f-6ba0-4adf-830e-7dde878076b9" />
 
 **Browser features:**
 
@@ -75,7 +75,7 @@ Click **Open** (or double-click a file) to load the selected pattern.
 
 Patterns stored on a connected machine's memory card can be loaded directly
 without saving them to disk first. Use **Machine → Load Card Stitch** to browse
-and open patterns from the card. See [Memory Card](Memory-Card) for details.
+and open patterns from the card. See [[Memory Card]] for details.
 
 ---
 
