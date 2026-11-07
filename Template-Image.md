@@ -12,9 +12,10 @@ A **template image** is a background picture displayed beneath the stitch patter
 - BMP (`.bmp`)
 - TIFF (`.tif`, `.tiff`)
 
-After selecting a file, the image appears on the canvas as a semi-transparent overlay.
-
-The image is scaled and positioned to fillthe canvas height. You can then resize and reposition it using the Resize/Rotate tool (see below).
+After selecting a file, the image appears on the canvas as a semi-transparent overlay. It is scaled
+to fit inside the working area (aspect ratio kept) and centred, and it is rotated with the view when
+you switch to the sewing-direction view. You can then resize and reposition it using the
+Resize/Rotate tool (see below).
 
 ---
 
@@ -22,7 +23,7 @@ The image is scaled and positioned to fillthe canvas height. You can then resize
 
 **Design → Template Image → Resize/Rotate** enters template editing mode.
 
-<img width="900" alt="template_resize" src="https://github.com/user-attachments/assets/7bf53e5a-c7e5-4328-b298-8b03550b1e80" />
+<img src="https://github.com/user-attachments/assets/7bf53e5a-c7e5-4328-b298-8b03550b1e80" />
 
 Eight handles appear around the image:
 
@@ -39,7 +40,10 @@ The **template edit toolbar** appears with two buttons:
 | ✓ Accept | Applies the transformation and exits template edit mode |
 | ✗ Cancel | Discards all changes and restores the previous state |
 
-> The template image position and size are not stored in the pattern file. They are session-only and will need to be repositioned after re-opening the file.
+> **Where the template is stored:** a `.9mm` or `.max` file embeds the image (as a preview), so it
+> comes back when the file is reopened. `.pcd`, `.pcq` and `.pcs` only store the image's **file name**,
+> so the image is reloaded from the pattern's folder — you are warned if it is missing. Position,
+> size and rotation are not stored in any format and must be redone after reopening.
 
 ---
 
