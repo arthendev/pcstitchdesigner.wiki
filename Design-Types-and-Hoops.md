@@ -12,15 +12,13 @@ Set the design type via the **Design** menu before adding stitches. The menu als
 
 ### P-Design
 
-The mode for creating 9 mm and MAXI stitch patterns, which can be stored in machines's internal memory. All drawing tools, auto-stitches, template images, and machine communication features are available.
+The active mode. It covers the 9 mm and MAXI stitch types as well as both embroidery hoop sizes.
+All drawing tools, selection and transformation, sections, auto-stitches, template images, colour
+editing and machine communication are available here.
 
 ### M-Design
 
-A mode for defining sequences of 9 mm stitches. Not yet implemented
-
-### Embroidery
-
-A mode for embroidery designs. Opening and preview functions are available. Editing and transferring to the machine are not implemented yet.
+A planned mode for defining sequences of 9 mm stitches. It is not present in the Design menu yet.
 
 ---
 
@@ -40,17 +38,21 @@ The classic 9mm stitch type for patterns that run along a narrow strip — the t
 
 | Property | Value |
 |----------|-------|
-| Canvas width | 998 units (166.3 mm) |
-| Canvas height | 359 units (59.8 mm) |
+| Canvas width | 999 units (166.5 mm) |
+| Canvas height | 360 units (60.0 mm) |
 | Typical use | Wide decorative patterns |
 
 MAXI patterns span a much larger area. The machine encodes transverse fabric transport as part of each stitch record, with intermediate stitches automatically inserted where large transverse jumps are needed.
 
 ### Hoop Designs (Small Hoop, Large Hoop)
 
-Two hoop canvas sizes are also available in the Design menu for embroidery patterns. Hoop designs are currently **preview-only** — opening and viewing files is supported, but editing and transferring to the machine are not implemented yet
+Two hoop canvas sizes are also available in the Design menu for embroidery patterns. Hoop designs
+are fully editable: they can be drawn and transformed like stitch patterns, given thread colours
+and colour changes, saved as `.pcs` and written to a memory card. P-Memory is not available for
+them.
 
-See [[Embroidery]] for details on hoop design types, supported file formats, and planned features.
+See [[Embroidery]] for details on hoop design types and supported file formats, and
+[[Colors|Thread Colors and Palette]] for the colour tools.
 
 ---
 
