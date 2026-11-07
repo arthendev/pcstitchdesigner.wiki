@@ -15,7 +15,7 @@
 python pc_designer.py
 ```
 
-To run from sources, you'd need Python with required libraries. Check [[Installation]] for details.
+To run from sources, you'd need Python with required libraries. Check [Installation](Installation.md) for details.
 
 ---
 
@@ -23,7 +23,7 @@ To run from sources, you'd need Python with required libraries. Check [[Installa
 
 The main window is divided into the following areas:
 
-<img width="1000" alt="main_window" src="https://github.com/user-attachments/assets/7da7d1e2-0498-4ed1-9e99-2b469eed21a3" />
+<img src="https://github.com/user-attachments/assets/3c2034ea-6278-433e-9e9e-7b45cebc63d3" />
 
 ### Title Bar
 
@@ -99,13 +99,13 @@ The status bar at the bottom shows four pieces of information:
 
 ## Opening a Pattern
 
-Use **File → Open** (Ctrl+O) to open a file browser, or **File → Browser** to open the Pattern Browser with a preview window. See [[File Management]] for details.
+Use **File → Open** (Ctrl+O) to open a file browser, or **File → Browser** to open the Pattern Browser with a preview window. See [File Management](File-Management.md) for details.
 
 ---
 
 ## Next Steps
 
-- Learn about [[Design Types and Hoops]] to choose the right canvas for your machine.
-- Explore [[Drawing Tools]] to start placing stitches.
+- Learn about [Design Types and Hoops](Design-Types-and-Hoops.md) to choose the right canvas for your machine.
+- Explore [Drawing Tools](Drawing-Tools.md) to start placing stitches.
 - See [Preferences](Preferences) to configure language, machine, and update settings.
-- See [[Keyboard Shortcuts]] for a quick-reference table.
+- See [Keyboard Shortcuts](Keyboard-Shortcuts.md) for a quick-reference table.
