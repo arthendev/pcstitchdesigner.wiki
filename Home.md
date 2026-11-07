@@ -23,7 +23,7 @@ To run from sources, you'd need Python with required libraries. Check [Installat
 
 The main window is divided into the following areas:
 
-<img width="1202" height="732" alt="main_window_overview_2" src="https://github.com/user-attachments/assets/3c2034ea-6278-433e-9e9e-7b45cebc63d3" />
+<img alt="main_window_overview_2" src="https://github.com/user-attachments/assets/3c2034ea-6278-433e-9e9e-7b45cebc63d3" />
 
 ### Title Bar
 
