@@ -1,21 +1,21 @@
 ## PC Stitch Designer Manual
 
-* [Home](Home.md)
-* [Getting Started](Getting-Started.md)
-* [Installation](Installation.md)
-* [File Management](File-Management.md)
-* [Design Types and Hoops](Design-Types-and-Hoops.md)
-* [Embroidery](Embroidery.md)
-* [Memory Card](Memory-Card.md)
-* [Drawing Tools](Drawing-Tools.md)
-* [Working with Stitches](Working-with-Stitches.md)
-* [Selection and Editing](Selection-and-Editing.md)
-* [Sections](Sections.md)
-* [Thread Colors and Palette](Colors.md)
-* [Automatic Stitches](Automatic-Stitches.md)
-* [Template Image](Template-Image.md)
-* [View and Zoom](View-and-Zoom.md)
-* [Animation](Animation.md)
-* [Preferences](Preferences.md)
-* [Machine Communication](Machine-Communication.md)
-* [Keyboard Shortcuts](Keyboard-Shortcuts.md)
+* [[Home]]
+* [[Getting Started]]
+* [[Installation]]
+* [[File Management]]
+* [[Design Types and Hoops]]
+* [[Embroidery]]
+* [[Memory Card]]
+* [[Drawing Tools]]
+* [[Working with Stitches]]
+* [[Selection and Editing]]
+* [[Sections]]
+* [[Thread Colors and Palette]]
+* [[Automatic Stitches]]
+* [[Template Image]]
+* [[View and Zoom]]
+* [[Animation]]
+* [[Preferences]]
+* [[Machine Communication]]
+* [[Keyboard Shortcuts]]
