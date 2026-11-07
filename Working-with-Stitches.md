@@ -1,15 +1,19 @@
 ## Stitch Elements
 
-A 9mm or MAXI pattern is a sequence of *elements*. The two primary element types are:
+A pattern is a sequence of *elements*:
 
 | Type | Appearance on canvas | Description |
 |------|---------------------|-------------|
 | **Normal stitch** | Filled circle connected by a line to the next point | A user-defined physical needle penetration point |
 | **Auto-stitch** | × marker (cross) | Automatically generated intermediate point to fill a gap that exceeds a defined maximum stitch length |
+| **Color change** | Line break; the thread colour changes from here | Switches to another thread of the palette (hoop designs only) |
+| **Section marker** | A normal stitch point that belongs to a section | Delimits a section; shown as a diamond in the section editor |
 
 Auto-stitches are computed dynamically according to user-defined settings. They appear on the canvas when *Show Automatic Stitch Points* is enabled. See [[Automatic Stitches]] for more.
 
-> **Color changes, trim elements, and thread color palettes** are part of embroidery (hoop) functionality and are not used in 9mm/MAXI patterns. See [[Embroidery]] for details.
+> **Colour changes and the thread palette** belong to embroidery (hoop) designs and are not used in 9 mm/MAXI patterns, which are sewn in the machine's own thread. See [[Colors|Thread Colors and Palette]].
+>
+> **Section markers** exist for every design type — see [[Sections]].
 
 ---
 
@@ -35,8 +39,10 @@ On 9mm and MAXI patterns:
 | Red circle | Last stitch (end of pattern) |
 | Blue circles + lines | Selected stitch points |
 | × cross | Auto-stitch point |
+| Line break | Colour change (hoop designs) or trim |
 
-Lines between stitches are per default drawn in black for 9mm/MAXI patterns. The color of lines, markers and their size can be changed in the program configuration.
+Lines between stitches are drawn in black for 9 mm/MAXI patterns and in the thread colour for hoop
+designs. Colours, widths and marker sizes are set in [[Preferences]].
 
 ---
 
