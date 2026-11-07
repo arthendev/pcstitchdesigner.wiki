@@ -6,8 +6,7 @@ The dialog is divided into three sections: **General**, **Display**, and **Exten
 
 ## General Preferences
 
-<img src="https://github.com/user-attachments/assets/1b234786-c7fa-4954-a084-13fbe81c645d" />
-
+<img src="https://github.com/user-attachments/assets/1001c4ad-37a7-46a9-ac72-76eab4282dab" />
 
 | Setting | Options | Description |
 |---------|---------|-------------|
