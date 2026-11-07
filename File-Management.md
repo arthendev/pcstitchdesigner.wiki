@@ -1,10 +1,32 @@
 ## Supported File Formats
 
-| Extension | Format | Read | Write | Notes |
-|-----------|--------|------|-------|-------|
-| `.pcd` | 9mm stitch pattern | ✓ | ✓ | Machine transfer available |
-| `.pcq` | MAXI stitch pattern | ✓ | ✓ | Machine transfer available |
-| `.pcs` | Embroidery pattern | ✓ | — | Preview/import only |
+### Native formats (read and write)
+
+| Extension | Format | Notes |
+|-----------|--------|-------|
+| `.pcd` | 9 mm stitch pattern | Original native format; can be sent to P-Memory |
+| `.pcq` | MAXI stitch pattern | Original native format; can be sent to P-Memory |
+| `.9mm` | 9 mm stitch file | Can embed a template image and sewing data |
+| `.max` | MAXI stitch file | Can embed a template image and sewing data |
+| `.pcs` | Embroidery pattern | Stores a 16-thread palette; can be written to a memory card |
+
+### Import-only formats (read)
+
+Third-party embroidery files are **opened**, not written. They are converted to PC Stitch Designer
+designs and placed in the smallest hoop that holds them (see below).
+
+| Extension | System | Notes |
+|-----------|--------|-------|
+| `.dst` | Tajima | No thread table — the default palette is used |
+| `.jef` | Janome | Thread table becomes the palette |
+| `.pec` | Brother | Colour indices resolved to thread colours |
+| `.pes` | Brother | Container around a PEC block; named threads take priority |
+| `.hus` | Husqvarna Viking | Compressed; fixed 29-colour thread table |
+| `.vip` | Husqvarna / PFAFF | Compressed; true 24-bit thread colours and an optional note |
+| `.vp3` | Husqvarna / PFAFF | One colour block per thread; the block colours become the palette |
+
+An invalid or truncated file is reported: a broken header raises an error, while a file that ends
+before its declared record count is still loaded and the missing part is reported as a warning.
 
 ---
 
@@ -14,7 +36,7 @@
 
 If the current pattern has unsaved changes, you are asked whether to save before continuing.
 
-> After creating a new pattern, set the design type via the **Design** menu before adding stitches. See [[Design Types and Hoops]].
+> After creating a new pattern, set the design type via the **Design** menu before adding stitches. See [Design Types and Hoops](Design-Types-and-Hoops.md).
 
 ---
 
@@ -22,7 +44,12 @@ If the current pattern has unsaved changes, you are asked whether to save before
 
 ### Standard File Dialog
 
-**File → Open** (Ctrl+O) opens the system file dialog filtered to *All Supported Files* (`.pcd`, `.pcq`, `.pcs`). Select a file and click **Open**.
+**File → Open** (Ctrl+O) opens the system file dialog filtered to *All Supported Files*. Select a
+file and click **Open**.
+
+When an import-only file is opened, the design is **fitted into a hoop**: the smallest hoop that
+holds it is chosen, the design is centred, and a design larger than the large hoop is scaled down
+evenly (you are told the percentage). The file is not modified on disk.
 
 ### Pattern Browser
 
@@ -33,12 +60,14 @@ If the current pattern has unsaved changes, you are asked whether to save before
 **Browser features:**
 
 - **File type filter** — Choose between:
-  - All Supported Files (`.pcd`, `.pcq`, `.pcs`)
-  - Stitch Files (`.pcd`, `.pcq`)
-  - Embroidery Files (`.pcs`)
+  - All Supported Files
+  - Stitch Files (`.pcd`, `.pcq`, `.9mm`, `.max`)
+  - 9mm Stitch Files (`.pcd`, `.9mm`)
+  - MAXI Stitch Files (`.pcq`, `.max`)
+  - Embroidery Files (`.pcs`, `.dst`, `.jef`, `.pec`, `.pes`, `.hus`, `.vip`, `.vp3`)
   - All Files
-- **Preview panel** — Shows the selected pattern rendered as connecting lines, scaled to fit the panel. The start stitch is marked green and the end stitch red.
-- **Pattern information** — Displays stitch type, element count, color count (if any), and pattern dimensions in mm.
+- **Preview panel** — Shows the selected pattern rendered with its thread colours, scaled to fit the panel. Colour changes break the line, as they do on the canvas. The start stitch is marked green and the end stitch red.
+- **Pattern information** — Displays stitch type, element count, colour count (if any), and pattern dimensions in mm.
 
 Click **Open** (or double-click a file) to load the selected pattern.
 
@@ -58,6 +87,19 @@ and open patterns from the card. See [Memory Card](Memory-Card) for details.
 | **File → Save As** | Ctrl+Shift+S | Always prompts for a new file name and location. |
 
 The title bar asterisk (`*`) disappears after a successful save.
+
+**Save As proposes the formats the design type can use:**
+
+| Design type | Offered formats | Default |
+|-------------|-----------------|---------|
+| 9 mm | `.pcd`, `.9mm` | `.pcd` |
+| MAXI | `.pcq`, `.max` | `.pcq` |
+| Hoop designs | `.pcs` | `.pcs` |
+
+`.9mm` and `.max` files additionally store the template image as an embedded preview, so it comes
+back when the file is reopened. A note that is too long for the selected format is reported before
+saving. An embroidery palette that is not exactly 16 colours is padded or reduced after your
+confirmation.
 
 ---
 
